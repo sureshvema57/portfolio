@@ -4,7 +4,7 @@ import {useEffect, useState} from 'react';
 
 const NameAnimation = () => {
     const firstName ='SURESH KRISHNA';
-    const lastName = 'VEMAVARAPU';
+    const lastName = 'V';
     const finalText = `${firstName} ${lastName}`;
     const [displayText, setDisplayText] = useState('N' + finalText.slice(1).replace(/[A-Z]/g, ' ')); // Start with N visible
     const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
